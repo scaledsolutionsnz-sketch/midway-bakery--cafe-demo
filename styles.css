@@ -240,7 +240,7 @@ svg.g{flex:none}
 .faq-item summary::-webkit-details-marker{display:none}
 .faq-item .pm{width:30px;height:30px;border-radius:50%;background:var(--gold-soft);color:var(--navy);display:grid;place-items:center;flex:none;transition:transform .3s ease,background .2s ease}
 .faq-item .pm svg{width:16px;height:16px}
-.faq-item[open] .pm{transform:rotate(45deg);background:var(--gold)}
+.faq-item[open] .pm{transform:rotate(180deg);background:var(--gold)}
 .faq-item .ans{padding:0 22px 20px;color:var(--muted)}
 .faq-item .ans p{margin:0}
 .faq-item .ans a{color:var(--navy);font-weight:700;text-decoration:underline;text-decoration-color:var(--gold-deep);text-underline-offset:3px}

@@ -1,6 +1,6 @@
 # Midway Bakery & Cafe
 
-> Pie shop at 76 Grove Road, Mayfield, Blenheim 7201, New Zealand, on State Highway 1 at the northern end of Blenheim. 24 pie flavours baked fresh every morning, and every pie is $7.80. Rated 4.8 out of 5 from 82 Google reviews.
+> Pie shop at 76 Grove Road, Mayfield, Blenheim 7201, New Zealand, on State Highway 1 at the northern end of Blenheim. 24 pie flavours baked fresh every morning, and every pie is $7.80. Rated 4.8 out of 5 from 91 Google reviews.
 
 ## Key facts
 - Address: 76 Grove Road, Mayfield, Blenheim 7201, Marlborough, New Zealand
@@ -21,5 +21,5 @@
 - Breakfast pies: Benedict Brunch Pie, Bacon & Egg, Bacon, Egg & Cheese
 
 ## Pages
-- [Home](https://midway-bakery-cafe-demo.vercel.app/): pies, customer favourites, Google reviews, FAQ, hours and location
-- [Menu](https://midway-bakery-cafe-demo.vercel.app/menu.html): the full pie menu with prices, plus sandwiches, donuts and sweets
+- [Home](https://www.midwaybakery.co.nz/): pies, customer favourites, Google reviews, FAQ, hours and location
+- [Menu](https://www.midwaybakery.co.nz/menu.html): the full pie menu with prices, plus sandwiches, donuts and sweets
