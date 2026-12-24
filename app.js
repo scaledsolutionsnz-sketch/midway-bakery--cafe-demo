@@ -70,6 +70,8 @@
   try{ nzDate = new Intl.DateTimeFormat("en-CA", {timeZone:"Pacific/Auckland", year:"numeric", month:"2-digit", day:"2-digit"}).format(new Date()); }catch(e){}
   var holidayShow = nzDate && nzDate < "2027-01-18";
   var holidayClosed = holidayShow && nzDate >= "2026-12-25";
+  /* after closing on Thu 24 Dec the next opening is 18 Jan, not tomorrow */
+  if(holidayShow && nzDate === "2026-12-24"){ var n0 = nzNow(); if(n0 && n0.min >= 1020) holidayClosed = true; }
   if(holidayShow){ document.querySelectorAll("[data-holiday]").forEach(function(el){ el.hidden = false; }); }
   var now = nzNow();
   if(now && holidayClosed){
