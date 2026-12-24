@@ -408,3 +408,12 @@ svg.g{flex:none}
   .ticker-track,.rev-track,.price-sticker svg,.float-review,.is-open .status-dot{animation:none}
   .ticker,.rev-row{overflow-x:auto}
 }
+
+/* holiday notice (Dec 2026 to Jan 2027) */
+.holiday-bar{background:var(--navy);color:var(--cream);border-bottom:3px solid var(--gold)}
+.holiday-inner{padding:.7rem 0;text-align:center}
+.holiday-bar p{margin:0;line-height:1.45}
+.holiday-xmas{font-family:var(--font-head);font-weight:700;color:var(--gold);font-size:1.02rem}
+.holiday-dates{font-size:.92rem;margin-top:.2rem!important;opacity:.95}
+.holiday-dates b{color:#fff}
+.holiday-note{background:var(--gold-soft);border:1px solid var(--gold-deep);border-radius:var(--radius-sm);padding:.65rem .85rem;margin:.75rem 0;font-size:.92rem;color:var(--ink)}

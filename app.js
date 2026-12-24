@@ -65,8 +65,20 @@
       return {day:day, min:(parseInt(o.hour, 10) % 24) * 60 + parseInt(o.minute, 10)};
     }catch(e){ return null; }
   }
+  /* holiday break: closed Fri 25 Dec 2026 to Sun 17 Jan 2027, back Mon 18 Jan */
+  var nzDate = "";
+  try{ nzDate = new Intl.DateTimeFormat("en-CA", {timeZone:"Pacific/Auckland", year:"numeric", month:"2-digit", day:"2-digit"}).format(new Date()); }catch(e){}
+  var holidayShow = nzDate && nzDate < "2027-01-18";
+  var holidayClosed = holidayShow && nzDate >= "2026-12-25";
+  if(holidayShow){ document.querySelectorAll("[data-holiday]").forEach(function(el){ el.hidden = false; }); }
   var now = nzNow();
-  if(now){
+  if(now && holidayClosed){
+    document.querySelectorAll("[data-open-status]").forEach(function(el){
+      el.textContent = "Closed for the holidays · back Monday 18 January";
+      var wrap = el.closest(".status");
+      if(wrap){ wrap.classList.add("is-closed"); }
+    });
+  } else if(now){
     var t = HOURS[now.day], open = false, text;
     if(t && now.min >= t[0] && now.min < t[1]){
       open = true;
